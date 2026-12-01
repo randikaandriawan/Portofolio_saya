@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Portofolio | Randika Andriawan</title>
+    <link rel="stylesheet" href="randika.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#Beranda">Beranda</a></li>
+                <li><a href="#T entangSaya">Tentang Saya</a></li>
+                <li><a href="#Pengalaman">Pengalaman</a></li>
+                <li><a href="#Prdidikan">Pendidikan</a></li>
+                <li><a href="#Proyek">Proyek</a></li>
+                <li><a href="#Kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="Beranda">
+            <div class="intro">
+                <div class="intro-text">
+                    <h1>Halo, Saya Randika Andriawan</h1>
+                    <h2>Mahasiswa Pendidikan Ilmu Komputer UPI</h2>
+                    <p>Saya tertarik di bidang IT Jaringan, Web Development, dan Programer.</p>
+                    <a href="Putih Minimalis Sederhana Profesional Administrasi Perkantoran Resume.pdf_20250618_032909_0000.pdf" download class="btn-cv">Unduh CV Saya</a>
+                </div>
+                <div class="intro-img">
+                    <img src="Desain tanpa judul.png" alt="Foto Randika Andriawan">
+                </div>
+            </div>
+        </section>
+
+        <section id="TentangSaya">
+            <h2>Tentang Saya</h2><br>
+            <p style="text-align:justify;">Saya adalah mahasiswa Pendidikan Ilmu Komputer di Universitas Pendidikan Indonesia. Sebelum kuliah, saya menempuh pendidikan di SMK BPPI Baleendah dengan jurusan Teknik Jaringan Komputer dan Telekomunikasi yang membuat saya terbiasa dengan dunia teknologi, dan sekarang saya sedang memperdalam pemrograman, terutama pengembangan web.</p>
+
+            <div class="box">
+                <div class="box-isi">
+                    <h3>Masa SMK dan PKL</h3>
+                    <p style="text-align: justify;">Di SMK, saya belajar dasar dasar jaringan komputer, mulai dari cara kerja jaringan, konfigurasi, perkablean, dan memecahkan masalah jaringan. Saya juga mengikuti Praktik Kerja Lapangan(PKL) di TikomDik, tempat yang memberi saya pengalaman yang sangat berharga.</p>
+                </div>
+
+                <div class="box-isi">
+                    <h3>Masa Kuliah</h3>
+                    <p style="text-align: justify;">Selama kuliah, saya belajar ngoding, menstrukturkan data, basis data, dan membuat website sederhana. Saat ini saya masih berlatih dengan HTML dan CSS, dan sudah pernah membuat beberapa proyek sederhana, salah satunya website kalkulator. Meski pengalaman saya belum banyak tapi saya belajar melalui proyek proyek kecil agar kemampuan saya makin meningkat.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="Pendidikan">
+            <h2>Pendidikan</h2>
+            <p>Pernah dan sedang menempuh pendidikan di:</p>
+            <div class="logo-list">
+            <a href="https://smk.sekolahbppi.sch.id/" target="_blank" title="SMK BPPI Baleendah (2022-2025)">
+                <img src="logosmk.png"lt="BPPI" width="100">
+            </a>
+
+            <a href="https://upi.edu" target="_blank" title="Universitas Pendidikan Indonesia (2025-sekarang)">
+                <img src="upi1.png" alt="UPI" width="100">
+            </a>
+            </div>
+        </section>
+
+        <section id="Pengalaman">
+            <h2>Pengalaman</h2>
+            <div class="single-card">
+                <div class="box-isi">
+                    <img src="tikomdik.jpeg" class="img-proyek">
+                    <h3 style="text-align: center;">Praktik Kerja Lapangan di TikomDik</h3>
+                    <p>Selama tiga bulan PKL di TikomDik, saya membantu tim teknisi jaringan kantor untuk menangani masalah jaringan kantor. Tugas saya itu mengganti kabel LAN yang sudah rusak, mengecek dan memperbaiki wifi yang bermasalah, dan memantau server agar tetap berjalan normal. Selain itu say juga mempelajari software, seperti instal linux, sama ubuntu.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="Proyek">
+            <h2>Proyek</h2>
+            <div class="single-card">
+                <div class="box-isi">
+                    <img src="proyekweb.png" alt="Proyek Cybercalc-Calculus Computation Engine" class="img-proyek">
+                    <h3 style="text-align: center;">Cybercalc-Calculus Computation Engine</h3>
+                    <p>Aplikasi berbasis web interaktif (Intelligent Calculus System) yang dirancang untuk membantu mahasiswa Pendidikan Ilmu Komputer UPI dalam memahami dan menyelesaikan konsep-konsep kalkulus.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="Kontak">
+            <h2 style="text-align: center;">Kontak</h2>
+            <p style="text-align: center;">Silakan hubungi saya melalui:</p>
+            <div class="single-card">
+                <div class="box-isi">
+                <form>
+                    <p>
+                        <label for="nama">Nama Lengkap</label><br>
+                        <input type="text" id="nama" name="nama" required>
+                    </p>
+
+                    <p>
+                        <label for="email">Email</label><br>
+                        <input type="email" id="email" name="email" required>
+                    </p>
+
+                    <p>
+                        <label for="pesan">Pesan</label><br>
+                        <textarea id="pesan" name="pesan" rows="4" cols="30" required></textarea>
+                    </p>
+
+                <button type="submit" id="btn" onclick="kirim_pesan()">Kirim Pesan</button>
+                </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Navigasi Cepat</h3>
+                <ul>
+                    <li><a href="#Beranda">Beranda</a></li>
+                    <li><a href="#TentangSaya">Tentang Saya</a></li>
+                    <li><a href="#Pendidikan">Pendidikan</a></li>
+                    <li><a href="#Pengalaman">Pengalaman</a></li>
+                    <li><a href="#Proyek">Proyek</a></li>
+                    <li><a href="#Kontak">Kontak</a></li>
+                </ul>
+            </div>
+
+             <div class="footer-col">
+                <h3>Kontak</h3>
+                <ul>
+                    <li>
+                        <a href="https://wa.me/6281224034449" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                        </a>
+                    </li>
+                    <li>
+                        <a href="mailto:randikaandriawan7@gmail.com">
+                            <i class="fa-solid fa-envelope"></i> Email
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.instagram.com/rndkadawn/" target="_blank">
+                            <i class="fa-brands fa-instagram"></i> Instagram
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p style="text-align: center;">&copy; 2026 Randika Andriawan. Semua hak cipta dilindungi.</p>
+        </div>
+    </footer>
+</body>
+<script src="randika.js"></script>
+</html>

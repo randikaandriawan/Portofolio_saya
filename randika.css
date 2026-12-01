@@ -1,0 +1,317 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    min-height: 100vh;
+    background-color: #f4f7fc;
+    background-image: radial-gradient(circle at 50% 50%, rgba(66, 133, 244, 0.35) 0%, transparent 60%);
+    background-attachment: fixed;
+}
+
+/*Nav bar*/
+header{
+    position: sticky;
+    top: 20px;
+    z-index: 10;
+    width: 90%;
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 16px 32px;
+    border-radius: 28px;
+    background:rgba(255, 255, 255, 1);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+nav ul li:first-child{
+    margin-right: auto;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: #333;
+    font-weight:600;
+}
+
+nav ul li a:hover{
+    color: #0b57d9;
+}
+
+section{
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 40px;
+    border-radius: 28px;
+    background: rgba(214, 228, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    scroll-margin-top: 100px;
+}
+
+/*Beranda*/
+.intro{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.intro-text{
+    flex: 0 1 600px;
+}
+
+.intro-text h1{
+    font-size: 2.2rem;
+    margin-bottom: 12px;
+}
+
+.intro-text h2{
+    font-size: 1.2rem;
+    margin-bottom: 16px;
+}
+
+.intro-text p{
+    line-height: 1.6rem;
+    color: #444;
+}
+
+.intro-img{
+    flex-shrink: 0;
+}
+
+.intro-img img{
+    width: 300px;
+    height: auto;
+    display: block;
+}
+
+.btn-cv{
+    display: inline-block;
+    margin-top: 50px;
+    padding: 12px 20px;
+    background-color:#0b57d9;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight:600;
+    border-radius: 28px;
+    transition: background-color 0.3s;
+}
+
+.btn-cv:hover{
+    background-color: #1557b0;
+}
+
+#TentangSaya{
+    text-align: center;
+    margin-bottom: 16px;
+    margin-top: 15px;
+    line-height: 1.5;
+}
+
+.box{
+    display: flex;
+    gap: 24px;
+    margin-top: 24px;
+}
+
+.box-isi{
+    flex: 1;
+    padding: 24px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.5);
+    border: 1px solid rgba(214, 228, 255, 0.2);
+}
+
+.box-isi h3{
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+}
+
+.box-isi p{
+    line-height: 1.6;
+    color: #444;
+}
+
+#Pendidikan{
+    text-align: center;
+}
+
+.single-card{
+    margin-top: 24px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/*Logo Pendidikan*/
+.logo-list{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    margin-top: 20px;
+}
+
+.logo-list img{
+    display: block;
+}
+
+#Pengalaman h2, #Proyek h2{
+    text-align: center;
+}
+
+#TentangSaya p, .box-isi p, #Pengalaman p, #Proyek p{
+    text-align: justify;
+}
+
+/*Foto PKL sama Proyek*/
+.img-proyek{
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    border-radius: 2%;
+    margin-bottom: 15px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#Kontak input, textarea{
+    width: 100%;
+    padding: 14px 16px;
+    margin-top: 6px;
+    border: 1px solid #d0d7e5;
+    border-radius: 14px;
+    background-color: #ffffff;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+#Kontak input:focus, textarea:focus{
+    outline: none;
+    border-color: #0b57d9;
+    box-shadow: 0 0 0 3px rgba(11, 87, 217, 0.15);
+}
+
+#Kontak textarea{
+    resize: vertical;
+    min-height: 140px;
+}
+
+#Kontak label{
+    font-weight: 600;
+    color: #333;
+}
+
+#Kontak button{
+    display: block;
+    margin: 30px auto 0;
+    padding: 12px 20px;
+    background-color: #0b57d9;
+    color: #ffffff;
+    border: none;
+    border-radius: 28px;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s, box-shadow 0.3s;
+}
+
+#Kontak button:hover{
+    background-color: #1557b0;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(11, 87, 217, 0.35);
+}
+
+#Kontak button:active{
+    transform: translateY(0);
+}
+
+footer{
+    background-color: #0b1329;
+    color: #ffffff;
+    padding: 50px 20px 20px 20px;
+    margin-top: 60px;
+    text-align: left;
+}
+
+.footer-container{
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: flex-start;
+    gap: 80px;
+    flex-wrap: wrap;
+    padding-bottom: 40px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-col{
+    text-align: left;
+}
+
+.footer-col h3{
+    font-size: 1.1rem;
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
+.footer-col ul{
+    list-style: none !important;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-col ul li{
+    margin-bottom: 12px;
+}
+
+.footer-col ul li a{
+    color: #cbd5e1 !important;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    transition: color 0.2s ease;
+}
+
+.footer-col ul li a:hover{
+    color: #ffffff !important;
+    text-decoration: underline;
+}
+
+.footer-col ul li a i{
+    margin-right: 10px;
+    width: 18px;
+    text-align: center;
+    color: #38bdf8;
+}
+
+.footer-bottom{
+    max-width: 1100px;
+    margin: 20px auto 0 auto;
+    text-align: left;
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 768px){
+   nav ul{ flex-wrap: wrap; gap: 12px; }
+   .intro, .box{ flex-direction: column; }
+   .intro-img img{ width: 220px; }
+}
